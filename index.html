@@ -4,17 +4,95 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NEXTPC.tj — периферия и аксессуары для геймеров</title>
-  <meta name="description" content="Одна фраза: что за дело, для кого и что человек получит">
+  <meta name="description" content="Игровые клавиатуры, мыши, наушники и аксессуары в Таджикистане. Цены в сомони, помощь с выбором, заказ в WhatsApp.">
+  <meta property="og:title" content="NEXTPC.tj — периферия и аксессуары для геймеров">
+  <meta property="og:description" content="Клавиатуры, мыши, наушники и всё к ним. Заказ в WhatsApp, доставка по Таджикистану.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@600;800&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
+  <header class="top">
+    <a class="logo" href="#">NEXTPC<span>.tj</span></a>
+    <nav aria-label="Разделы">
+      <a href="#catalog">Каталог</a>
+      <a href="#brands">Бренды</a>
+      <a href="#order">Как заказать</a>
+    </nav>
+    <a class="btn primary" href="https://wa.me/992717177711" data-ask="Привет! Хочу выбрать игровую периферию.">WhatsApp</a>
+  </header>
+
   <main>
     <section class="hero">
-      <h1>Заголовок: утверждение, а не название услуги</h1>
-      <p>Пока заготовка: стиль, шрифты и палитру агент поставит по скиллу nurtech-sayt.</p>
+      <div class="hero-text">
+        <h1>Сетап, в котором хочется играть дольше</h1>
+        <p class="lead">Клавиатуры, мыши, наушники и всё, что к ним нужно. Подскажем, что взять под твои игры и бюджет, назовём цену в сомони и привезём по Таджикистану.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/992717177711" data-ask="Привет! Хочу выбрать игровую периферию.">Написать в WhatsApp</a>
+          <a class="btn ghost" href="https://instagram.com/nextpc.tj" target="_blank" rel="noopener">Instagram @nextpc.tj</a>
+        </div>
+      </div>
+      <div class="keys" aria-hidden="true">
+        <span class="key" style="--i:0">N</span>
+        <span class="key" style="--i:1">E</span>
+        <span class="key lit" style="--i:2">X</span>
+        <span class="key" style="--i:3">T</span>
+        <span class="key" style="--i:4">P</span>
+        <span class="key" style="--i:5">C</span>
+        <span class="key wide" style="--i:6">.tj</span>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <h2>Что у нас есть</h2>
+      <p class="sub">Нажми на категорию, и откроется WhatsApp с готовым сообщением. Цены и наличие уточняем в переписке.</p>
+      <ul class="cats">
+        <li><a href="https://wa.me/992717177711" data-topic="клавиатуры">Клавиатуры <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="мыши">Мыши <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="наушники">Наушники <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="микрофоны">Микрофоны <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="коврики">Коврики <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="веб-камеры">Веб-камеры <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="кейкапы и переключатели">Кейкапы и переключатели <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="кабели">Кабели <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="кронштейны и лампы для мониторов">Кронштейны и лампы для мониторов <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="глайды для мышей">Глайды для мышей <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="игровые рукава">Игровые рукава <span class="ask">Узнать цену</span></a></li>
+        <li><a href="https://wa.me/992717177711" data-topic="средства для ухода за клавиатурой">Уход за клавиатурой <span class="ask">Узнать цену</span></a></li>
+      </ul>
+    </section>
+
+    <section id="brands">
+      <h2>Бренды, которые мы возим</h2>
+      <p class="brands">
+        <span>AJAZZ</span> <span>AULA</span> <span>Razer</span> <span>MAONO</span> <span>Logitech</span> <span>HKC</span> <span>LANGTU</span> <span>MCHOSE</span> <span>Royal Kludge</span> <span>и другие</span>
+      </p>
+      <p class="sub">Нужной модели нет в списке? Спроси в WhatsApp.</p>
+    </section>
+
+    <section id="order">
+      <h2>Как заказать</h2>
+      <ol class="steps">
+        <li><h3>Напиши, что ищешь</h3><p>В WhatsApp или Instagram: модель или задача и бюджет в сомони.</p></li>
+        <li><h3>Получи цену и наличие</h3><p>Ответим по конкретным моделям и объясним, чем они отличаются.</p></li>
+        <li><h3>Подтверди заказ</h3><p>Договоримся о доставке по Таджикистану, и товар в пути к тебе.</p></li>
+      </ol>
     </section>
   </main>
+
+  <footer id="contacts">
+    <h2>Не знаешь, что выбрать? Напиши, подскажем.</h2>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/992717177711" data-ask="Привет! Хочу выбрать игровую периферию.">Написать в WhatsApp</a>
+      <a class="btn ghost" href="https://instagram.com/nextpc.tj" target="_blank" rel="noopener">Instagram @nextpc.tj</a>
+    </div>
+    <p class="phone"><a href="tel:+992717177711">+992 07 171 77 11</a></p>
+    <p class="small">NEXTPC.tj, магазин игровой периферии и аксессуаров. Таджикистан.</p>
+  </footer>
+
+  <a class="sticky-cta btn primary" href="https://wa.me/992717177711" data-ask="Привет! Хочу выбрать игровую периферию.">Написать в WhatsApp</a>
 </body>
 </html>
